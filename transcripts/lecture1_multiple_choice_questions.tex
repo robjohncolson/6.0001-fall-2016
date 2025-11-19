@@ -1,0 +1,328 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{tcolorbox}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{multicol}
+
+% Code listing settings
+\lstset{
+    language=Python,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{red},
+    showstringspaces=false,
+    frame=none,
+    backgroundcolor=\color{gray!10},
+    breaklines=true
+}
+
+% Header settings
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{MIT 6.0001 - Lecture 1: Concept Drill}
+\rhead{Name: \underline{\hspace{3cm}}}
+\cfoot{\thepage}
+
+\begin{document}
+
+\begin{center}
+    \Large\textbf{Lecture 1: Multiple Choice Practice}\\
+    \large\textit{What is Computation? Python Basics}\\[0.5em]
+    \normalsize 25 Questions - Circle the BEST answer
+\end{center}
+
+\vspace{1em}
+
+\begin{enumerate}
+
+% Question 1: Computer fundamentals
+\item According to the lecture, what two fundamental things does a computer do?
+\begin{enumerate}[label=\alph*)]
+    \item Stores programs in memory and executes them sequentially
+    \item Performs calculations and remembers the results in memory
+    \item Processes user input and displays output on the screen
+    \item Compiles source code and runs the executable program
+\end{enumerate}
+
+% Question 2: Computer limitations
+\item What key limitation of computers did Dr. Bell emphasize multiple times?
+\begin{enumerate}[label=\alph*)]
+    \item Computers can only store a finite amount of data
+    \item Computers only know what you explicitly tell them
+    \item Computers can only perform one task at a time
+    \item Computers require electricity to maintain memory
+\end{enumerate}
+
+% Question 3: Declarative vs Imperative
+\item Which statement best represents imperative knowledge?
+\begin{enumerate}[label=\alph*)]
+    \item The square root of 16 equals 4 when multiplied
+    \item A number's square root times itself equals the original
+    \item To find a square root, repeatedly average your guess
+    \item The geometric mean of two numbers is their square root
+\end{enumerate}
+
+% Question 4: Python scalar types
+\item Which of the following is NOT a scalar type in Python?
+\begin{enumerate}[label=\alph*)]
+    \item \texttt{int} for representing whole number values
+    \item \texttt{list} for representing sequences of values
+    \item \texttt{float} for representing decimal number values
+    \item \texttt{bool} for representing true or false values
+\end{enumerate}
+
+% Question 5: Type checking
+\item What Python function returns the data type of an object?
+\begin{enumerate}[label=\alph*)]
+    \item \texttt{type()} returns the classification of the object
+    \item \texttt{class()} returns the classification of the object
+    \item \texttt{typeof()} returns the classification of the object
+    \item \texttt{check()} returns the classification of the object
+\end{enumerate}
+
+% Question 6: Integer division
+\item What is the result of the Python expression \texttt{7 // 2}?
+\begin{enumerate}[label=\alph*)]
+    \item 3.5 because it performs standard division operation
+    \item 3 because it performs integer division truncation
+    \item 4 because it rounds to the nearest integer
+    \item 1 because it returns the remainder value
+\end{enumerate}
+
+% Question 7: Modulo operator
+\item What does the modulo operator (\%) return in Python?
+\begin{enumerate}[label=\alph*)]
+    \item The quotient after dividing two numeric values
+    \item The percentage of the first value to second
+    \item The remainder after integer division of values
+    \item The decimal portion of a division operation
+\end{enumerate}
+
+% Question 8: Power operator
+\item Which Python operator calculates exponentiation (powers)?
+\begin{enumerate}[label=\alph*)]
+    \item \texttt{\^{}} raises the first value to second power
+    \item \texttt{**} raises the first value to second power
+    \item \texttt{pow} raises the first value to second power
+    \item \texttt{\$} raises the first value to second power
+\end{enumerate}
+
+% Question 9: Variable assignment
+\item In the statement \texttt{radius = 5.2}, what is happening?
+\begin{enumerate}[label=\alph*)]
+    \item Testing if radius equals 5.2 in memory currently
+    \item Binding the name radius to value 5.2 in memory
+    \item Comparing radius variable with numeric value 5.2
+    \item Declaring radius must be 5.2 for program execution
+\end{enumerate}
+
+% Question 10: Assignment operator
+\item What does the equals sign (=) mean in Python programming?
+\begin{enumerate}[label=\alph*)]
+    \item It tests whether two values are mathematically equal
+    \item It assigns the right-side value to left-side variable
+    \item It declares that both sides must remain equivalent
+    \item It establishes a permanent relationship between values
+\end{enumerate}
+
+% Question 11: Expression evaluation
+\item In \texttt{area = pi * radius ** 2}, what happens first?
+\begin{enumerate}[label=\alph*)]
+    \item The multiplication of pi times radius occurs first
+    \item The exponentiation of radius to power 2 occurs first
+    \item The assignment to variable area occurs first
+    \item The evaluation happens simultaneously without order
+\end{enumerate}
+
+% Question 12: Variable rebinding
+\item After executing \texttt{x = 3} then \texttt{x = x + 1}, what is x?
+\begin{enumerate}[label=\alph*)]
+    \item 3 because variables cannot modify their own values
+    \item 4 because x gets rebound to the new calculated value
+    \item Error because x appears on both equation sides
+    \item 1 because only the increment value is stored
+\end{enumerate}
+
+% Question 13: Programming vs Math
+\item Why is \texttt{x = x + 1} valid in programming but not mathematics?
+\begin{enumerate}[label=\alph*)]
+    \item Programming uses assignment while math uses equality
+    \item Programming allows approximate values unlike mathematics
+    \item Programming ignores logical contradictions in statements
+    \item Programming processes statements differently than math
+\end{enumerate}
+
+% Question 14: Memory and values
+\item When you rebind a variable to a new value, what happens to the old value?
+\begin{enumerate}[label=\alph*)]
+    \item It gets immediately deleted from computer memory
+    \item It remains in memory but loses its variable binding
+    \item It gets moved to a backup memory location
+    \item It gets merged with the new value automatically
+\end{enumerate}
+
+% Question 15: Comments in Python
+\item How do you add a comment to Python code?
+\begin{enumerate}[label=\alph*)]
+    \item Use \texttt{//} before the comment text line
+    \item Use \texttt{\#} before the comment text line
+    \item Use \texttt{/* */} around the comment text block
+    \item Use \texttt{--} before the comment text line
+\end{enumerate}
+
+% Question 16: Variable updates
+\item Given this code, what is the value of \texttt{area} after line 3?
+\begin{lstlisting}
+radius = 2
+area = 3.14 * radius ** 2
+radius = 3
+\end{lstlisting}
+\begin{enumerate}[label=\alph*)]
+    \item 28.26 because radius was updated to value 3
+    \item 12.56 because area uses radius value of 2
+    \item 18.84 because it averages both radius values
+    \item Error because radius changed after area calculation
+\end{enumerate}
+
+% Question 17: Type conversion
+\item What does \texttt{float(3)} return in Python?
+\begin{enumerate}[label=\alph*)]
+    \item 3 as an integer type without any change
+    \item 3.0 as a floating point decimal number
+    \item "3.0" as a string representation of number
+    \item Error because 3 is already a valid number
+\end{enumerate}
+
+% Question 18: Boolean values
+\item Which are the only two values of the \texttt{bool} type?
+\begin{enumerate}[label=\alph*)]
+    \item \texttt{true} and \texttt{false} in lowercase letters
+    \item \texttt{True} and \texttt{False} with capital letters
+    \item \texttt{1} and \texttt{0} as numeric representations
+    \item \texttt{yes} and \texttt{no} as logical values
+\end{enumerate}
+
+% Question 19: NoneType
+\item What is the value of Python's \texttt{NoneType}?
+\begin{enumerate}[label=\alph*)]
+    \item \texttt{null} representing absence of any value
+    \item \texttt{None} representing absence of any value
+    \item \texttt{0} representing absence of any value
+    \item \texttt{""} representing absence of any value
+\end{enumerate}
+
+% Question 20: Order of operations
+\item What is the result of \texttt{2 + 3 * 4} in Python?
+\begin{enumerate}[label=\alph*)]
+    \item 20 because operations execute left to right
+    \item 14 because multiplication has higher precedence
+    \item 11 because addition has higher precedence
+    \item 24 because it evaluates both operations twice
+\end{enumerate}
+
+% Question 21: Float division
+\item What is the result of \texttt{5 / 2} in Python 3?
+\begin{enumerate}[label=\alph*)]
+    \item 2 because it performs integer division truncation
+    \item 2.5 because it performs floating point division
+    \item 3 because it rounds to nearest integer value
+    \item Error because operands have different types
+\end{enumerate}
+
+% Question 22: Variable naming
+\item Which statement about Python variable names is correct?
+\begin{enumerate}[label=\alph*)]
+    \item Variable names must start with a capital letter
+    \item Variable names can contain letters, numbers, underscores
+    \item Variable names can begin with any numeric digit
+    \item Variable names must be exactly eight characters long
+\end{enumerate}
+
+% Question 23: Expressions
+\item What is an expression in Python?
+\begin{enumerate}[label=\alph*)]
+    \item A statement that assigns values to variables only
+    \item A combination of objects and operators yielding value
+    \item A comment that explains what code is doing
+    \item A function that performs a specific task
+\end{enumerate}
+
+% Question 24: Memory binding
+\item What does "binding" mean in Python variable assignment?
+\begin{enumerate}[label=\alph*)]
+    \item Permanently locking a value in memory storage
+    \item Connecting a variable name to a value in memory
+    \item Combining two different values into one object
+    \item Converting between different data type formats
+\end{enumerate}
+
+% Question 25: Computer speed
+\item According to the lecture, approximately how many calculations can modern computers perform?
+\begin{enumerate}[label=\alph*)]
+    \item A million calculations every second typically
+    \item A billion calculations every second typically  
+    \item A thousand calculations every second typically
+    \item A trillion calculations every second typically
+\end{enumerate}
+
+\end{enumerate}
+
+\vspace{2em}
+\hrule
+\vspace{1em}
+
+\section*{Answer Key}
+\begin{multicols}{5}
+\small
+\begin{enumerate}
+    \item b
+    \item b
+    \item c
+    \item b
+    \item a
+    \item b
+    \item c
+    \item b
+    \item b
+    \item b
+    \item b
+    \item b
+    \item a
+    \item b
+    \item b
+    \item b
+    \item b
+    \item b
+    \item b
+    \item b
+    \item b
+    \item b
+    \item b
+    \item b
+    \item b
+\end{enumerate}
+\end{multicols}
+
+\vspace{1em}
+\hrule
+\vspace{1em}
+
+\section*{Concept Distribution}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Computer Fundamentals:} Questions 1-2, 25
+    \item \textbf{Knowledge Types:} Question 3
+    \item \textbf{Python Data Types:} Questions 4-5, 17-19
+    \item \textbf{Mathematical Operators:} Questions 6-8, 20-21
+    \item \textbf{Variables \& Assignment:} Questions 9-10, 12, 22, 24
+    \item \textbf{Programming vs Math:} Questions 13, 16
+    \item \textbf{Memory \& Binding:} Questions 14, 24
+    \item \textbf{Expressions:} Questions 11, 23
+    \item \textbf{Comments:} Question 15
+\end{itemize}
+
+\end{document}

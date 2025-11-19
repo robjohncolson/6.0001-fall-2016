@@ -1,0 +1,308 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{tcolorbox}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{multicol}
+
+% Code listing settings
+\lstset{
+    language=Python,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{red},
+    showstringspaces=false,
+    frame=single,
+    backgroundcolor=\color{gray!10},
+    breaklines=true
+}
+
+% Header settings
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{MIT 6.0001 - Lecture 1: What is Computation?}
+\rhead{Name: \underline{\hspace{3cm}}}
+\cfoot{\thepage}
+
+% Box for timestamps
+\newtcolorbox{timebox}{
+    colback=blue!5!white,
+    colframe=blue!75!black,
+    title=Video Timestamp,
+    fonttitle=\bfseries
+}
+
+% Box for key concepts
+\newtcolorbox{keybox}{
+    colback=green!5!white,
+    colframe=green!50!black,
+    title=Key Concept,
+    fonttitle=\bfseries
+}
+
+\begin{document}
+
+\begin{center}
+    \Large\textbf{Lecture 1: Follow-Along Worksheet}\\
+    \large\textit{Introduction to Computation and Python Basics}\\[0.5em]
+    \normalsize Computer Club - Week 1
+\end{center}
+
+\section*{Learning Targets for Today}
+\begin{itemize}[leftmargin=*]
+    \item[$\square$] Write and execute basic Python commands using \texttt{print()}
+    \item[$\square$] Create variables and understand assignment (=) vs equality (==)
+    \item[$\square$] Perform arithmetic operations (+, -, *, /, **, \%)
+    \item[$\square$] Add comments to code using \# symbol
+    \item[$\square$] Use Spyder/Thonny autocomplete features
+\end{itemize}
+
+\vspace{1em}
+\hrule
+\vspace{1em}
+
+\section{Course Overview and Introduction}
+
+\begin{timebox}[title={00:00 - 02:09}]
+Watch the introduction and course overview
+\end{timebox}
+
+\textbf{Q1.} According to Dr. Bell, what are the THREE big things you'll get out of this course? (Listen at 03:41)
+\begin{enumerate}[label=\alph*)]
+    \item \underline{\hspace{5cm}}
+    \item \underline{\hspace{5cm}}
+    \item \underline{\hspace{5cm}}
+\end{enumerate}
+
+\textbf{Q2.} What is Dr. Bell's \#1 advice for students new to programming? (Listen at 02:37)
+\\[0.5em]
+\underline{\hspace{\textwidth}}
+
+\section{What Does a Computer Do?}
+
+\begin{timebox}[title={06:50 - 08:40}]
+Understanding computer capabilities
+\end{timebox}
+
+\textbf{Q3.} Fill in the blanks about what computers fundamentally do:
+\begin{enumerate}[label=\alph*)]
+    \item Performs \underline{\hspace{3cm}} (How many per second? \underline{\hspace{2cm}})
+    \item Remembers \underline{\hspace{3cm}} (How much storage is common? \underline{\hspace{2cm}})
+\end{enumerate}
+
+\begin{keybox}
+\textbf{Important:} ``Computers only know what you \underline{\hspace{2cm}} them.'' (08:06)
+\end{keybox}
+
+\section{Types of Knowledge}
+
+\begin{timebox}[title={08:40 - 10:31}]
+Declarative vs. Imperative Knowledge
+\end{timebox}
+
+\textbf{Q4.} Match the type of knowledge with its definition:
+\begin{multicols}{2}
+\begin{enumerate}[label=\alph*)]
+    \item Declarative knowledge: \\
+    \underline{\hspace{5cm}}
+    \item Imperative knowledge: \\
+    \underline{\hspace{5cm}}
+\end{enumerate}
+\columnbreak
+\begin{itemize}
+    \item[$\bullet$] Recipe or how-to
+    \item[$\bullet$] Statement of fact
+\end{itemize}
+\end{multicols}
+
+\textbf{Q5.} Watch the raffle demonstration (09:50 - 11:19). List the 4 steps in the imperative recipe:
+\begin{enumerate}
+    \item \underline{\hspace{8cm}}
+    \item \underline{\hspace{8cm}}
+    \item \underline{\hspace{8cm}}
+    \item \underline{\hspace{8cm}}
+\end{enumerate}
+
+\section{Python Programming Basics}
+
+\begin{timebox}[title={28:57 - 30:59}]
+Introduction to Python Objects
+\end{timebox}
+
+\textbf{Q6.} What are the four scalar (basic) object types in Python? (30:59)
+\begin{enumerate}[label=\alph*)]
+    \item \texttt{int} - Example: \underline{\hspace{2cm}}
+    \item \texttt{float} - Example: \underline{\hspace{2cm}}
+    \item \texttt{bool} - Values: \underline{\hspace{2cm}} and \underline{\hspace{2cm}}
+    \item \texttt{NoneType} - Value: \underline{\hspace{2cm}}
+\end{enumerate}
+
+\textbf{Q7.} What Python function can you use to check the type of an object? \underline{\hspace{3cm}}
+
+\section{Mathematical Operations}
+
+\begin{timebox}[title={34:30 - 35:41}]
+Python operators and expressions
+\end{timebox}
+
+\textbf{Q8.} Complete this table of Python operators:
+
+\begin{center}
+\begin{tabular}{|l|c|l|}
+\hline
+\textbf{Operation} & \textbf{Symbol} & \textbf{Example Result} \\
+\hline
+Addition & + & $3 + 2 = $ \underline{\hspace{1cm}} \\
+\hline
+Subtraction & - & $3 - 2 = $ \underline{\hspace{1cm}} \\
+\hline
+Multiplication & * & $3 * 2 = $ \underline{\hspace{1cm}} \\
+\hline
+Division & / & $3 / 2 = $ \underline{\hspace{1cm}} \\
+\hline
+Integer division & // & $3 // 2 = $ \underline{\hspace{1cm}} \\
+\hline
+Remainder (modulo) & \underline{\hspace{1cm}} & $3 \% 2 = $ \underline{\hspace{1cm}} \\
+\hline
+Power & \underline{\hspace{1cm}} & $3 ** 2 = $ \underline{\hspace{1cm}} \\
+\hline
+\end{tabular}
+\end{center}
+
+\section{Variables and Assignment}
+
+\begin{timebox}[title={36:13 - 38:40}]
+Creating and using variables
+\end{timebox}
+
+\textbf{Q9.} What symbol is used for assignment in Python? \underline{\hspace{1cm}}
+
+\textbf{Q10.} In the assignment \texttt{pi = 3.14159}:
+\begin{itemize}
+    \item What goes on the LEFT side? \underline{\hspace{3cm}}
+    \item What goes on the RIGHT side? \underline{\hspace{3cm}}
+\end{itemize}
+
+\textbf{Q11.} Write the code shown for calculating circle area (37:35):
+\begin{lstlisting}
+# Calculate the area of a circle
+
+
+
+
+\end{lstlisting}
+
+\section{Programming vs. Math}
+
+\begin{timebox}[title={38:40 - 39:53}]
+Understanding the difference between math and programming
+\end{timebox}
+
+\begin{keybox}
+In programming, the equal sign (=) means \underline{\hspace{3cm}}, NOT equality!
+\end{keybox}
+
+\textbf{Q12.} Why is \texttt{radius = radius + 1} valid in programming but not in math?
+\\[0.5em]
+\underline{\hspace{\textwidth}}
+\\[0.5em]
+\underline{\hspace{\textwidth}}
+
+\section{Variable Rebinding}
+
+\begin{timebox}[title={39:53 - 42:47}]
+Understanding how variables change in memory
+\end{timebox}
+
+\textbf{Q13.} Trace through this code and fill in the memory diagram:
+
+\begin{minipage}{0.5\textwidth}
+\begin{lstlisting}
+pi = 3.14
+radius = 2.2
+area = pi * radius ** 2
+radius = radius + 1
+\end{lstlisting}
+\end{minipage}
+\begin{minipage}{0.5\textwidth}
+\textbf{Memory after line 4:}
+\begin{itemize}
+    \item pi $\rightarrow$ \underline{\hspace{2cm}}
+    \item radius $\rightarrow$ \underline{\hspace{2cm}}
+    \item area $\rightarrow$ \underline{\hspace{2cm}}
+\end{itemize}
+\end{minipage}
+
+\textbf{Q14. CRITICAL THINKING:} After line 4, why doesn't the value of \texttt{area} automatically update when \texttt{radius} changes?
+\\[0.5em]
+\underline{\hspace{\textwidth}}
+\\[0.5em]
+\underline{\hspace{\textwidth}}
+
+\section{Practice Exercise}
+
+Now let's practice what we learned! Open Spyder or Thonny and try this:
+
+\begin{lstlisting}
+# Your first Python program!
+# Add a comment with your name here
+
+# Create variables for a rectangle
+length = 5
+width = 3
+
+# Calculate area
+area = length * width
+
+# Calculate perimeter
+perimeter = 2 * (length + width)
+
+# Print the results (we'll learn more about print next time)
+print("Area:", area)
+print("Perimeter:", perimeter)
+
+# Now change the dimensions
+length = length * 2  # Double the length
+# What happens to area and perimeter? Why?
+\end{lstlisting}
+
+\textbf{Q15.} Run the code above. What are the final values?
+\begin{itemize}
+    \item Area: \underline{\hspace{2cm}}
+    \item Perimeter: \underline{\hspace{2cm}}
+    \item New length: \underline{\hspace{2cm}}
+\end{itemize}
+
+\section{Reflection Questions}
+
+\textbf{Q16.} What's one thing from today's lecture that surprised you about how computers work?
+\\[0.5em]
+\underline{\hspace{\textwidth}}
+\\[0.5em]
+\underline{\hspace{\textwidth}}
+
+\textbf{Q17.} Which Python operator do you think will be most useful for your future programs? Why?
+\\[0.5em]
+\underline{\hspace{\textwidth}}
+\\[0.5em]
+\underline{\hspace{\textwidth}}
+
+\section*{Exit Ticket}
+Write one line of Python code that creates a variable and uses at least one arithmetic operator:
+\begin{lstlisting}
+
+
+\end{lstlisting}
+
+\vspace{1em}
+\hrule
+\vspace{0.5em}
+
+\textbf{Next Week Preview:} We'll learn about \texttt{if} statements, \texttt{while} loops, and create the Lost Forest game!
+
+\end{document}

@@ -1,0 +1,29 @@
+| Timestamp | Visual Description                                                                                                      |
+| :-------: | :---------------------------------------------------------------------------------------------------------------------: |
+| 00:00     | The screen displays "MIT OpenCourseWare" and course information.                                                        |
+| 00:31     | The speaker, a professor, is visible at a podium in a lecture hall.                                                     |
+| 00:39     | The speaker is now showing a screen with code.                                                                          |
+| 08:18     | The screen shows the code again.                                                                                        |
+| 12:34     | The speaker is visible at a podium in a lecture hall.                                                                   |
+| 14:09     | The screen shows the code again.                                                                                        |
+| 16:54     | The speaker is visible at a podium in a lecture hall.                                                                   |
+| 17:05     | The screen now shows a map of the MIT campus.                                                                           |
+| 20:01     | The screen now shows a flowchart diagram for a simple "if" statement.                                                   |
+| 21:22     | The screen now shows a flowchart diagram for an "if/else" statement.                                                    |
+| 22:20     | The screen now shows a flowchart diagram for an "if/elif/else" statement.                                               |
+| 24:15     | The screen now shows an example of Python code with "if", "elif", and "else" statements, including nested conditionals. |
+| 26:27     | The screen now shows a graphic from the video game "The Legend of Zelda".                                               |
+| 27:04     | The screen now shows pseudocode for an "if/else" structure.                                                             |
+| 28:11     | The screen now shows pseudocode for a "while" loop.                                                                     |
+| 28:53     | The screen now shows a flowchart diagram for a "while" loop.                                                            |
+| 29:32     | The screen now shows Python code for the "Lost Forest" game.                                                            |
+| 30:24     | The screen now shows the code being executed.                                                                           |
+| 32:34     | The speaker returns to the code execution screen.                                                                       |
+| 33:06     | The code is executing and printing "p" repeatedly.                                                                      |
+| 33:34     | The screen returns to the Python code example.                                                                          |
+| 33:53     | The screen now shows the same counting program rewritten using a "for" loop.                                            |
+| 35:07     | The screen now shows the general structure of a "for" loop with `range(some_num)`.                                      |
+| 36:10     | The screen now shows the different ways to use the `range` function.                                                    |
+| 37:36     | The screen now shows examples of "for" loops using different `range` parameters.                                        |
+| 40:55     | The screen now shows an example of a "break" statement inside nested "while" loops.                                     |
+| 42:14     | The screen now shows a table comparing "for" and "while" loops.                                                         |

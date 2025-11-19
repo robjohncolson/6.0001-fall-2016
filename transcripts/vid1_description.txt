@@ -1,0 +1,185 @@
+00:00
+A title card displays the MIT OpenCourseWare logo and copyright information.
+
+00:30
+The camera shows the lecturer, Ana Bell, standing behind a desk in a large lecture hall with blackboards behind her.
+
+00:52
+A slide appears titled "WELCOME!" with the course number 6.0001 and the lecture title "What is Computation?"
+
+01:17
+A slide titled "TODAY" lists the lecture agenda, including course info, computation, python basics, and mathematical operations.
+
+02:09
+A slide titled "FAST PACED COURSE" appears. It features a large red warning text: "New to programming? PRACTICE. PRACTICE? PRACTICE!"
+
+03:41
+A slide displays a diagram with three connected circles labeled "PROBLEM SOLVING," "KNOWLEDGE OF CONCEPTS," and "PROGRAMMING SKILL."
+
+04:18
+The camera returns to Ana Bell at the podium.
+
+04:45
+A slide titled "TOPICS" appears. Red brackets highlight the first two points regarding data structures, iteration, and recursion.
+
+05:18
+The red brackets on the slide move down to highlight "abstraction of procedures" and "organize and modularize systems."
+
+06:10
+The red brackets move to the bottom to highlight "classes of algorithms" and "complexity of algorithms."
+
+06:50
+The camera returns to Ana Bell.
+
+07:30
+A slide titled "WHAT DOES A COMPUTER DO" appears, listing "performs calculations" and "remembers results" with a background image of mathematical equations.
+
+08:06
+A red circle appears on the slide around the text: "computers only know what you tell them."
+
+08:40
+A slide titled "TYPES OF KNOWLEDGE" contrasts declarative knowledge with imperative knowledge.
+
+09:18
+The camera returns to Ana Bell, who is holding a cardboard box (a Google Cardboard VR viewer).
+
+09:50
+The "TYPES OF KNOWLEDGE" slide returns, this time listing a specific 4-step "imperative" recipe for a raffle.
+
+10:31
+The view switches to a screencast of Ana’s laptop showing a Google Spreadsheet populated with student names and timestamps.
+
+11:19
+The screencast switches to the Spyder IDE (code editor), showing lines of Python code.
+
+12:17
+The camera returns to the lecture hall. Ana is walking into the audience to hand the prize to a student.
+
+12:50
+A slide titled "A NUMERICAL EXAMPLE" appears, showing an algorithm for finding the square root of a number with a table of values at the bottom.
+
+13:22
+A red circle highlights the first row of values in the table on the slide.
+
+14:05
+A red circle highlights the fourth step of the algorithm: "Using the new guess, repeat process until close enough."
+
+14:32
+A slide titled "WHAT IS A RECIPE" appears, showing three numbered components of a recipe next to a checklist icon.
+
+15:08
+The camera returns to Ana Bell.
+
+16:31
+A slide titled "COMPUTERS ARE MACHINES" appears, featuring a picture of a calculator under the heading "fixed program computer."
+
+17:16
+The camera returns to Ana Bell.
+
+18:01
+A diagram titled "BASIC MACHINE ARCHITECTURE" is displayed. It shows a "Control Unit" and an "Arithmetic Logic Unit" connected to Memory.
+
+18:49
+The camera returns to Ana Bell.
+
+19:29
+The "BASIC MACHINE ARCHITECTURE" diagram returns. Hand-drawn red arrows indicate the flow of data and instructions between the memory and the units.
+
+19:53
+A slide titled "STORED PROGRAM COMPUTER" lists the sequence of instructions built from a predefined set of primitive instructions.
+
+20:28
+A slide titled "BASIC PRIMITIVES" mentions Alan Turing and the six primitives required to compute anything.
+
+21:12
+A comic-book style "POW!" graphic appears on the slide next to the text: "anything computable in one language is computable in any other programming language."
+
+21:45
+The camera returns to Ana Bell.
+
+22:19
+A slide titled "ASPECTS OF LANGUAGES" appears, focusing on "primitive constructs" with a word cloud graphic at the bottom.
+
+22:50
+The slide updates to focus on "syntax," comparing valid/invalid syntax in English ("cat dog boy") versus programming languages ("hi"5).
+
+23:28
+The camera returns to Ana Bell.
+
+24:08
+The slide updates to focus on "static semantics," showing examples that are syntactically valid but have errors (e.g., "I are hungry").
+
+24:36
+The camera returns to Ana Bell.
+
+25:51
+A slide titled "ASPECTS OF LANGUAGES" focuses on "semantics." It includes a cartoon of a woman speaking to a lamp to illustrate ambiguity in English.
+
+26:56
+A slide titled "WHERE THINGS GO WRONG" lists syntactic errors, static semantic errors, and errors of meaning.
+
+27:28
+The camera returns to Ana Bell.
+
+28:12
+A slide titled "PYTHON PROGRAMS" defines definitions, commands, and the Python interpreter.
+
+28:57
+The view switches to a screencast of the Spyder IDE. Ana is typing simple math (2+4) into the console on the right.
+
+29:29
+A slide titled "OBJECTS" appears. It shows a picture of Ana Bell next to a picture of Chewbacca to illustrate object types (Human vs. Wookie).
+
+30:09
+The camera returns to Ana Bell.
+
+30:59
+A slide titled "SCALAR OBJECTS" lists int, float, bool, and NoneType, along with code examples for type().
+
+31:53
+A slide titled "TYPE CONVERSIONS (CAST)" shows examples of converting integers to floats and vice versa.
+
+32:30
+The camera returns to Ana Bell.
+
+33:00
+A slide titled "PRINTING TO CONSOLE" contrasts entering an expression in the shell versus using the print command.
+
+33:41
+The view switches to the Spyder IDE screencast. Ana types 3+2 into the editor script on the left and runs it.
+
+34:09
+The camera returns to Ana Bell.
+
+34:30
+A slide titled "EXPRESSIONS" appears, explaining that objects and operators combine to form expressions.
+
+35:09
+A slide titled "OPERATORS ON ints and floats" lists standard math operators. Additional operators for remainder % and power ** appear at the bottom.
+
+35:41
+The camera returns to Ana Bell.
+
+36:13
+A slide titled "BINDING VARIABLES AND VALUES" shows code examples of assigning values to the variables pi and pi_approx.
+
+36:59
+Red boxes appear on the slide highlighting the values on the right side of the equal signs.
+
+37:35
+The camera returns to Ana Bell.
+
+38:40
+A slide titled "ABSTRACTING EXPRESSIONS" shows code calculating the area of a circle using variables pi and radius.
+
+39:26
+A slide titled "PROGRAMMING vs MATH" explains that radius = radius + 1 is valid in programming but not in math equations.
+
+39:53
+A slide titled "CHANGING BINDINGS" explains re-binding variable names.
+
+41:08
+An animated diagram appears on the slide representing memory. It shows the variable radius shifting its arrow from the value 2.2 to a new value 3.2.
+
+42:14
+The camera returns to Ana Bell for the conclusion of the lecture.
